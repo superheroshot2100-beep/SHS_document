@@ -1,0 +1,456 @@
+Date: Tue, 8 Dec 2026 08:35:47 +0700 (ICT)
+Message-ID: <1261727256.7487.1796693747469@confluence>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_7486_2036596094.1796693747468"
+
+------=_Part_7486_2036596094.1796693747468
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Danh m=E1=BB=A5c Error Code d=C3=B9ng chung cho lu=E1=BB=93ng =
+=C4=91=E1=BA=B7t mua</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        font-size: 10pt;
+        line-height: 1.2;
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-link-pressed, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        page-break-after: avoid;
+    }
+
+    pre {
+        font-family: Monaco, "Courier New", monospace;
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Danh m=E1=BB=A5c Error Code d=C3=B9ng chung cho lu=E1=BB=93ng =C4=
+=91=E1=BA=B7t mua</h1>
+    <div class=3D"Section1">
+        <div class=3D"table-wrap">
+ <table class=3D"wrapped relative-table confluenceTable" style=3D"width: 10=
+1.677%;">
+  <colgroup>
+   <col style=3D"width: 7.40822%;">
+   <col style=3D"width: 5.04871%;">
+   <col style=3D"width: 19.6047%;">
+   <col style=3D"width: 29.571%;">
+   <col style=3D"width: 21.5062%;">
+   <col style=3D"width: 16.7853%;">
+  </colgroup>
+  <tbody class=3D"">
+   <tr class=3D"">
+    <th scope=3D"col" class=3D"confluenceTh">Error Code</th>
+    <th scope=3D"col" class=3D"confluenceTh">HTTP</th>
+    <th scope=3D"col" class=3D"confluenceTh">=C3=9D ngh=C4=A9a</th>
+    <th scope=3D"col" class=3D"confluenceTh">Message (vi)</th>
+    <th scope=3D"col" class=3D"confluenceTh">Ki=E1=BB=83u hi=E1=BB=83n th=
+=E1=BB=8B FE</th>
+    <th scope=3D"col" class=3D"confluenceTh">API</th>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-201</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">Ngo=C3=A0i th=E1=BB=9Di gian giao d=E1=BB=8B=
+ch</td>
+    <td class=3D"confluenceTd">Hi=E1=BB=87n =C4=91ang ngo=C3=A0i th=E1=BB=
+=9Di gian giao d=E1=BB=8Bch tr=C3=A1i phi=E1=BA=BFu. Th=E1=BB=9Di gian giao=
+ d=E1=BB=8Bch: {startTime} =E2=80=93 {endTime}, c=C3=A1c ng=C3=A0y l=C3=A0m=
+ vi=E1=BB=87c. Vui l=C3=B2ng th=E1=BB=AD l=E1=BA=A1i sau.</td>
+    <td class=3D"confluenceTd">Popup th=C3=B4ng b=C3=A1o l=E1=BB=97i =E2=80=
+=94 ti=C3=AAu =C4=91=E1=BB=81 'Ngo=C3=A0i th=E1=BB=9Di gian giao d=E1=BB=8B=
+ch' =E2=80=94 [=C4=90=C3=B3ng]</td>
+    <td class=3D"confluenceTd">7, 10, 12, 14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-205</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">KH ch=C6=B0a c=C3=B3 sub88</td>
+    <td class=3D"confluenceTd">=C4=90=E1=BB=83 giao d=E1=BB=8Bch tr=C3=A1i =
+phi=E1=BA=BFu, Qu=C3=BD kh=C3=A1ch c=E1=BA=A7n =C4=91=C4=83ng k=C3=BD Ti=E1=
+=BB=83u kho=E1=BA=A3n 88.</td>
+    <td class=3D"confluenceTd">Popup '=C4=90=C4=83ng k=C3=BD ti=E1=BB=83u k=
+ho=E1=BA=A3n =C4=91=E1=BB=83 ti=E1=BA=BFp t=E1=BB=A5c' =E2=80=94 [=C4=90=C3=
+=B3ng] [=C4=90=C4=83ng k=C3=BD]</td>
+    <td class=3D"confluenceTd">7</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-206</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">M=E1=BB=9F sub88 kh=C3=B4ng th=C3=A0nh c=C3=
+=B4ng</td>
+    <td class=3D"confluenceTd">=C4=90=C4=83ng k=C3=BD ti=E1=BB=83u kho=E1=
+=BA=A3n kh=C3=B4ng th=C3=A0nh c=C3=B4ng. Qu=C3=BD kh=C3=A1ch vui l=C3=B2ng =
+th=E1=BB=AD l=E1=BA=A1i ho=E1=BA=B7c li=C3=AAn h=E1=BB=87 CSKH.</td>
+    <td class=3D"confluenceTd">Popup =E2=80=94 [=C4=90=C3=B3ng]</td>
+    <td class=3D"confluenceTd">8</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-207</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">Ch=C6=B0a =C4=91=E1=BB=A7 =C4=91i=E1=BB=81u =
+ki=E1=BB=87n giao d=E1=BB=8Bch TP (vi ph=E1=BA=A1m domain VSD ho=E1=BA=B7c =
+N=C4=90TCN, k=E1=BB=83 c=E1=BA=A3 k=C3=A8m =C4=91i=E1=BB=81u ki=E1=BB=87n k=
+h=C3=A1c)</td>
+    <td class=3D"confluenceTd">Qu=C3=BD kh=C3=A1ch ch=C6=B0a =C4=91=E1=BB=
+=A7 =C4=91i=E1=BB=81u ki=E1=BB=87n giao d=E1=BB=8Bch tr=C3=A1i phi=E1=BA=BF=
+u doanh nghi=E1=BB=87p ri=C3=AAng l=E1=BA=BB. Vui l=C3=B2ng li=C3=AAn h=E1=
+=BB=87 CSKH =C4=91=E1=BB=83 =C4=91=C6=B0=E1=BB=A3c h=E1=BB=97 tr=E1=BB=A3.<=
+/td>
+    <td class=3D"confluenceTd">Popup =E2=80=94 ti=C3=AAu =C4=91=E1=BB=81 'C=
+h=C6=B0a =C4=91=E1=BB=A7 =C4=91i=E1=BB=81u ki=E1=BB=87n giao d=E1=BB=8Bch T=
+r=C3=A1i phi=E1=BA=BFu' =E2=80=94 [Li=C3=AAn h=E1=BB=87 CSKH]</td>
+    <td class=3D"confluenceTd">7</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-208</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">KH ch=C6=B0a c=C3=B3 sub86 (=C4=91=E1=BA=A1t=
+ domain VSD, N=C4=90TCN)</td>
+    <td class=3D"confluenceTd">=C4=90=E1=BB=83 giao d=E1=BB=8Bch tr=C3=A1i =
+phi=E1=BA=BFu, Qu=C3=BD kh=C3=A1ch c=E1=BA=A7n =C4=91=C4=83ng k=C3=BD Ti=E1=
+=BB=83u kho=E1=BA=A3n 86.</td>
+    <td class=3D"confluenceTd">Popup M=E1=BB=9F sub86 =E2=80=94 CTA TBU SRS=
+ Q34</td>
+    <td class=3D"confluenceTd">7</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-213</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">Ti=E1=BB=81n thanh to=C3=A1n v=C6=B0=E1=BB=
+=A3t s=E1=BB=91 d=C6=B0 kh=E1=BA=A3 d=E1=BB=A5ng sub88</td>
+    <td class=3D"confluenceTd">V=C6=B0=E1=BB=A3t qu=C3=A1 s=E1=BB=91 d=C6=
+=B0 kh=E1=BA=A3 d=E1=BB=A5ng</td>
+    <td class=3D"confluenceTd">Inline (Form); Popup sau OTP: 'S=E1=BB=91 d=
+=C6=B0 ti=E1=BB=81n kh=E1=BA=A3 d=E1=BB=A5ng kh=C3=B4ng =C4=91=E1=BB=A7. Qu=
+=C3=BD kh=C3=A1ch vui l=C3=B2ng nh=E1=BA=ADp l=E1=BA=A1i kh=E1=BB=91i l=C6=
+=B0=E1=BB=A3ng.'</td>
+    <td class=3D"confluenceTd">10, 14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-214</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">KL =C4=91=E1=BA=B7t &gt; KL kh=E1=BA=A3 d=E1=
+=BB=A5ng kho l=E1=BA=BB t=E1=BA=A1i th=E1=BB=9Di =C4=91i=E1=BB=83m =C4=91=
+=E1=BA=B7t l=E1=BB=87nh</td>
+    <td class=3D"confluenceTd">Kh=E1=BB=91i l=C6=B0=E1=BB=A3ng =C4=91=E1=BA=
+=B7t mua v=C6=B0=E1=BB=A3t kh=E1=BB=91i l=C6=B0=E1=BB=A3ng kh=E1=BA=A3 d=E1=
+=BB=A5ng hi=E1=BB=87n t=E1=BA=A1i. Qu=C3=BD kh=C3=A1ch vui l=C3=B2ng nh=E1=
+=BA=ADp l=E1=BA=A1i kh=E1=BB=91i l=C6=B0=E1=BB=A3ng.</td>
+    <td class=3D"confluenceTd">Popup th=C3=B4ng b=C3=A1o l=E1=BB=97i =E2=80=
+=94 [=C4=90=C3=B3ng] =E2=86=92 v=E1=BB=81 Form</td>
+    <td class=3D"confluenceTd">14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-215</td>
+    <td class=3D"confluenceTd">400</td>
+    <td class=3D"confluenceTd">K=E1=BB=B3 h=E1=BA=A1n kh=C3=B4ng thu=E1=BB=
+=99c ch=C3=ADnh s=C3=A1ch</td>
+    <td class=3D"confluenceTd">K=E1=BB=B3 h=E1=BA=A1n kh=C3=B4ng h=E1=BB=A3=
+p l=E1=BB=87</td>
+    <td class=3D"confluenceTd">Reset K=E1=BB=B3 h=E1=BA=A1n</td>
+    <td class=3D"confluenceTd">10, 12</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-216</td>
+    <td class=3D"confluenceTd">400</td>
+    <td class=3D"confluenceTd">M=C3=A3 TP kh=C3=B4ng c=C3=B3 ch=C3=ADnh s=
+=C3=A1ch b=C3=A1n online</td>
+    <td class=3D"confluenceTd">Tr=C3=A1i phi=E1=BA=BFu kh=C3=B4ng c=C3=B2n =
+=C4=91=C6=B0=E1=BB=A3c ch=C3=A0o b=C3=A1n</td>
+    <td class=3D"confluenceTd">Popup =E2=80=94 [=C4=90=C3=B3ng]</td>
+    <td class=3D"confluenceTd">9, 10, 12</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-217</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">M=C3=A3 ng=C6=B0=E1=BB=9Di gi=E1=BB=9Bi thi=
+=E1=BB=87u kh=C3=B4ng h=E1=BB=A3p l=E1=BB=87</td>
+    <td class=3D"confluenceTd">M=C3=A3 ng=C6=B0=E1=BB=9Di gi=E1=BB=9Bi thi=
+=E1=BB=87u kh=C3=B4ng h=E1=BB=A3p l=E1=BB=87</td>
+    <td class=3D"confluenceTd">Inline</td>
+    <td class=3D"confluenceTd">11, 12</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-218</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">KL kh=C3=B4ng ph=E1=BA=A3i s=E1=BB=91 nguy=
+=C3=AAn d=C6=B0=C6=A1ng</td>
+    <td class=3D"confluenceTd">Kh=E1=BB=91i l=C6=B0=E1=BB=A3ng kh=C3=B4ng h=
+=E1=BB=A3p l=E1=BB=87</td>
+    <td class=3D"confluenceTd">Inline</td>
+    <td class=3D"confluenceTd">10, 12</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-221</td>
+    <td class=3D"confluenceTd">404</td>
+    <td class=3D"confluenceTd">draftId kh=C3=B4ng t=E1=BB=93n t=E1=BA=A1i /=
+ h=E1=BA=BFt h=E1=BA=A1n</td>
+    <td class=3D"confluenceTd">Phi=C3=AAn =C4=91=E1=BA=B7t l=E1=BB=87nh =C4=
+=91=C3=A3 h=E1=BA=BFt h=E1=BA=A1n. Qu=C3=BD kh=C3=A1ch vui l=C3=B2ng th=E1=
+=BB=B1c hi=E1=BB=87n l=E1=BA=A1i.</td>
+    <td class=3D"confluenceTd">Popup =E2=86=92 v=E1=BB=81 Chi ti=E1=BA=BFt =
+TP</td>
+    <td class=3D"confluenceTd">13, 14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-222</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">Ch=C6=B0a =C4=91=E1=BB=8Dc =C4=91=E1=BB=A7 m=
+=E1=BA=ABu bi=E1=BB=83u / ch=C6=B0a tick cam k=E1=BA=BFt</td>
+    <td class=3D"confluenceTd">Qu=C3=BD kh=C3=A1ch vui l=C3=B2ng =C4=91=E1=
+=BB=8Dc v=C3=A0 x=C3=A1c nh=E1=BA=ADn c=C3=A1c h=E1=BB=93 s=C6=A1 li=C3=AAn=
+ quan</td>
+    <td class=3D"confluenceTd">Popup</td>
+    <td class=3D"confluenceTd">13, 14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">OTP-001</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">OTP kh=C3=B4ng =C4=91=C3=BAng</td>
+    <td class=3D"confluenceTd">Theo OTP service chung</td>
+    <td class=3D"confluenceTd">Theo [G_OTP_SPEC]</td>
+    <td class=3D"confluenceTd">14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">OTP-002</td>
+    <td class=3D"confluenceTd">422</td>
+    <td class=3D"confluenceTd">OTP h=E1=BA=BFt h=E1=BA=A1n</td>
+    <td class=3D"confluenceTd">Theo OTP service chung</td>
+    <td class=3D"confluenceTd">Theo [G_OTP_SPEC]</td>
+    <td class=3D"confluenceTd">14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">OTP-003</td>
+    <td class=3D"confluenceTd">429</td>
+    <td class=3D"confluenceTd">V=C6=B0=E1=BB=A3t s=E1=BB=91 l=E1=BA=A7n nh=
+=E1=BA=ADp/g=E1=BB=ADi OTP</td>
+    <td class=3D"confluenceTd">Theo OTP service chung</td>
+    <td class=3D"confluenceTd">Theo [G_OTP_SPEC]</td>
+    <td class=3D"confluenceTd">13, 14</td>
+   </tr>
+   <tr class=3D"">
+    <td class=3D"confluenceTd">BND-230</td>
+    <td class=3D"confluenceTd">409</td>
+    <td class=3D"confluenceTd">Request tr=C3=B9ng (Idempotency-Key =C4=91=
+=C3=A3 x=E1=BB=AD l=C3=BD)</td>
+    <td class=3D"confluenceTd">=E2=80=94 (tr=E1=BA=A3 l=E1=BA=A1i k=E1=BA=
+=BFt qu=E1=BA=A3 l=E1=BA=A7n =C4=91=E1=BA=A7u, code '00')</td>
+    <td class=3D"confluenceTd">Hi=E1=BB=83n th=E1=BB=8B m=C3=A0n K=E1=BA=BF=
+t qu=E1=BA=A3 nh=C6=B0 l=E1=BA=A7n =C4=91=E1=BA=A7u</td>
+    <td class=3D"confluenceTd">14</td>
+   </tr>
+  </tbody>
+ </table>
+</div>
+    </div>
+</body>
+</html>
+------=_Part_7486_2036596094.1796693747468--
